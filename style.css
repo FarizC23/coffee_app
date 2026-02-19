@@ -1,0 +1,270 @@
+/* ===== COFFEE WARM THEME ===== */
+:root {
+    --primary: #5D4037;      /* Brown - Coffee */
+    --primary-dark: #4E342E;
+    --secondary: #F5F1E6;    /* Cream */
+    --accent: #D4A017;       /* Amber/Gold */
+    --text: #2E1F18;         /* Dark Brown */
+    --bg: #FFF9F0;           /* Off-white */
+    --card-bg: #FFFFFF;
+    --border: #E0D6C9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* === HALAMAN LOGIN === */
+body.login-page {
+    background: var(--bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    background: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(93, 64, 55, 0.15);
+    border: 1px solid var(--border);
+}
+
+.login-container h1 {
+    color: var(--primary);
+    text-align: center;
+    margin-bottom: 24px;
+    font-weight: 600;
+}
+
+.login-form label {
+    display: block;
+    margin-top: 16px;
+    font-weight: 500;
+    color: var(--primary);
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px 16px;
+    margin-top: 8px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--secondary);
+    font-size: 15px;
+    color: var(--text);
+}
+
+.login-form input:focus {
+    outline: none;
+    border-color: var(--accent);
+    background: white;
+}
+
+.login-form button {
+    width: 100%;
+    margin-top: 24px;
+    padding: 14px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.login-form button:hover {
+    background: var(--primary-dark);
+}
+
+/* === HALAMAN UTAMA (Barista, AM, Admin) === */
+body:not(.login-page) {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(93, 64, 55, 0.15);
+    border: 1px solid var(--border);
+}
+
+h2, h3 {
+    color: var(--primary);
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+/* === Form & Input (Halaman Utama) === */
+input, select, textarea, button {
+    padding: 10px 12px;
+    margin: 6px 0 12px 0;
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 15px;
+    background: var(--secondary);
+    color: var(--text);
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+    background: white;
+}
+
+button, .btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border-radius: 6px;
+}
+
+button:hover, .btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(93, 64, 55, 0.2);
+}
+
+/* === Table === */
+table {
+    width: 100%;
+    margin: 16px 0;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+}
+
+th {
+    background: var(--primary);
+    color: white;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background-color: var(--secondary);
+}
+
+tr:hover {
+    background-color: #FAF5EE;
+}
+
+/* === Tab Navigation (Admin) === */
+div[style*="margin: 20px 0;"] button {
+    background: var(--secondary);
+    color: var(--primary);
+    border: 1px solid var(--border);
+    margin-right: 8px;
+    padding: 8px 16px;
+}
+
+div[style*="margin: 20px 0;"] button:hover {
+    background: var(--primary);
+    color: white;
+    transform: none;
+    box-shadow: none;
+}
+
+/* === Modal (AM Approval) === */
+.modal-content {
+    background: var(--card-bg) !important;
+    border: 1px solid var(--border);
+    box-shadow: 0 10px 30px rgba(93, 64, 55, 0.2);
+}
+
+.modal-content h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+/* === Status Badge === */
+.status-disetujui {
+    background: #E8F5E9;
+    color: #2E7D32;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.status-ditolak {
+    background: #FFEBEE;
+    color: #C62828;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.status-diajukan {
+    background: #FFF8E1;
+    color: #FF8F00;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+/* === Responsive === */
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+    
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+    
+    th, td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+    
+    td:before, th:before {
+        content: attr(data-label) ": ";
+        position: absolute;
+        left: 6px;
+        width: 45%;
+        padding-right: 10px;
+        white-space: nowrap;
+        font-weight: bold;
+    }
+}
